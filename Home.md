@@ -16,4 +16,4 @@
 
 4.загружать на сайт графический материал (фото-видео изображения, различные файлы и т.п.).
 
-![1](https://yandex.ru/images/search/?rpt=imageview&redircnt=1636269807.1&url=https%3A%2F%2Favatars.mds.yandex.net%2Fget-images-cbir%2F251444%2FBa4KiMrnMNXBTp0WW56MqQ6005%2Forig&cbir_id=251444%2FBa4KiMrnMNXBTp0WW56MqQ6005)
+![1](https://trello.com/1/cards/6135bfeb18bb0e067919e112/attachments/6159c4eb76fa40565d4c9d1a/download/22.png)
