@@ -16,4 +16,4 @@
 
 4.загружать на сайт графический материал (фото-видео изображения, различные файлы и т.п.).
 
-![1](https://trello.com/1/cards/6135bfeb18bb0e067919e112/attachments/6159c4eb76fa40565d4c9d1a/download/22.png)
+![](https://fs.znanio.ru/d5af0e/b7/f0/fc2adc4f1bd586badc239e9f58c94c85ac.jpg)
